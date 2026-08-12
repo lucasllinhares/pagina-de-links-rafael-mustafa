@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Rafael Mustafá — Links</title>
+<meta name="description" content="Links úteis de Dr Rafael Mustafá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --text: #2a2a2a;
+    --text-muted: #5c584f;
+    --text-faint: #8a8578;
+    --line: #d8d3c5;
+    --accent: #8a9a5b;
+    --scrim-strong: rgba(15, 15, 15, .9);
+    --scrim-mid: rgba(15, 15, 15, .8);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text);
+  }
+
+  a { color: var(--text); }
+
+  a:hover { color: var(--accent); }
+
+  a:focus-visible,
+  .link-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .page {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--line);
+  }
+
+  .identity {
+    text-align: center;
+    margin-top: 6px;
+  }
+
+  .identity h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .identity p {
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    max-width: 360px;
+  }
+
+  .divider {
+    width: 100%;
+    max-width: 280px;
+    height: 1px;
+    background: var(--line);
+    border: 0;
+    margin: 10px 0 4px;
+  }
+
+  .links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .section-label {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: .03em;
+    color: var(--text-faint);
+  }
+
+  .links .section-label:not(:first-child) {
+    margin-top: 8px;
+  }
+
+  .link-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 180px;
+    border-radius: 14px;
+    overflow: hidden;
+    text-decoration: none;
+    background-color: var(--line);
+    background-size: cover;
+    background-position: center;
+    isolation: isolate;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+
+  .link-card:hover,
+  .link-card:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .18);
+  }
+
+  .link-card:hover { color: #fff; }
+
+  .link-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+      var(--scrim-strong) 0%,
+      var(--scrim-mid) 40%,
+      rgba(15, 15, 15, .35) 55%,
+      rgba(15, 15, 15, 0) 68%);
+    pointer-events: none;
+  }
+
+  .link-card__body {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding: 26px;
+    width: 60%;
+    max-width: 320px;
+  }
+
+  .link-card__title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
+  }
+
+  .link-card--lg .link-card__title { font-size: 30px; }
+
+  .link-card__title .muted { color: var(--line); }
+
+  .link-card__desc {
+    font-size: 15px;
+    color: #e4e4e0;
+    line-height: 1.4;
+  }
+
+  .link-card__arrow {
+    position: absolute;
+    z-index: 1;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 16px;
+  }
+
+  @media (max-width: 380px) {
+    .link-card__body { width: 72%; padding: 20px; }
+    .link-card__title { font-size: 22px; }
+    .link-card--lg .link-card__title { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<main class="page">
+
+  <img
+    class="avatar"
+    src="https://downloadscdn6.magnific.com/23/2148912/2148911841.jpg?filename=smiley-handsome-man-posing.jpg&token=exp=1786559014~hmac=6f2baca9c3ba8c84744b9181868ec984"
+    alt="Foto de perfil de Dr Rafael Mustafá"
+    width="96" height="96"
+    loading="eager">
+
+  <div class="identity">
+    <h1>Dr Rafael Mustafá</h1>
+    <p>Links úteis.</p>
+  </div>
+
+  <hr class="divider">
+
+  <nav class="links" aria-label="Links">
+
+    <h2 class="section-label">:: Para médicos</h2>
+
+    <!-- TODO: replace href with the real WhatsApp / contact link -->
+    <a
+      class="link-card link-card--lg"
+      href="#"
+      style="background-image:url('https://downloadscdn6.magnific.com/23/2148120/2148119780.jpg?filename=portrait-smiling-young-man-with-his-arm-crossed-standing-against-orange-backdrop.jpg&token=exp=1786558883~hmac=22ce3e70adfd006f7c86430a69675685')"
+      target="_blank" rel="noopener">
+      <span class="link-card__body">
+        <span class="link-card__title">Vamos<br>conversar</span>
+      </span>
+      <span class="link-card__arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <!-- TODO: replace href with the real consultoria / application link -->
+    <a
+      class="link-card"
+      href="#"
+      style="background-image:url('https://downloadscdn6.magnific.com/1163/5/4224.jpg?filename=smiling-businessman-working-office-looking-camera-using-laptop.jpg&token=exp=1786559015~hmac=0cae72c3bf436d9e1aa342b056b1cc34')"
+      target="_blank" rel="noopener">
+      <span class="link-card__body">
+        <span class="link-card__title">Consultoria <span class="muted">grátis</span> comigo</span>
+        <span class="link-card__desc">Aplique para ter uma análise da sua marca ou landing page.</span>
+      </span>
+      <span class="link-card__arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <h2 class="section-label">:: Para pacientes</h2>
+
+    <!-- TODO: replace href with the real YouTube channel link -->
+    <a
+      class="link-card"
+      href="#"
+      style="background-image:url('https://downloadscdn6.magnific.com/637285/3/2898.jpg?filename=young-smiling-man-writing-notes-while-making-phone-call-using-laptop-home.jpg&token=exp=1786558888~hmac=39611e7b280a9fc503c87a604d3883c0')"
+      target="_blank" rel="noopener">
+      <span class="link-card__body">
+        <span class="link-card__title">Me acompanhe no youtube</span>
+      </span>
+      <span class="link-card__arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <!-- TODO: replace href with the real Instagram profile link -->
+    <a
+      class="link-card"
+      href="#"
+      style="background-image:url('https://downloadscdn6.magnific.com/482257/48/47600.jpg?filename=business-man-talking-online-videocall-meeting-with-webcam-using-remote-teleconference-chat-meet-with-colleagues-internet-chatting-videoconference-call-laptop-telework.jpg&token=exp=1786558890~hmac=ca5771080bb7572b992bbf1bbbec397c')"
+      target="_blank" rel="noopener">
+      <span class="link-card__body">
+        <span class="link-card__title">Me siga no instagram</span>
+      </span>
+      <span class="link-card__arrow" aria-hidden="true">↗</span>
+    </a>
+
+  </nav>
+
+</main>
+
+</body>
+</html>
